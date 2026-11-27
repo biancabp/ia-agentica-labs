@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+*.pt
+runs/
+chroma_db/
+results_*.json
